@@ -1,3 +1,6 @@
-Welcome to the succinct-java wiki!
+Welcome to the succinct wiki!
 
-Go to <http://anuragkh.github.io/succinct> to view the project documentation.
+To view API Documentation, go to:
+
+* <http://amplab.github.io/succinct/succinct-core/> for core module JavaDocs.
+* <http://amplab.github.io/succinct/succinct-spark/> for spark module ScalaDocs.
